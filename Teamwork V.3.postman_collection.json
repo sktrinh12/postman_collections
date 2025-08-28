@@ -1,0 +1,2316 @@
+{
+	"info": {
+		"_postman_id": "5f03e320-c040-4308-bb3a-791120068cf6",
+		"name": "Teamwork V.3",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39942558"
+	},
+	"item": [
+		{
+			"name": "Activity",
+			"item": [
+				{
+					"name": "Latest Activity (All Projects)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/latestactivity",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"latestactivity"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "List lastest activity for specific Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/api/v3/projects/{projectId}/latestactivity",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"api",
+								"v3",
+								"projects",
+								"{projectId}",
+								"latestactivity"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Budgets",
+			"item": [
+				{
+					"name": "Update an Existing Notification",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budget/notifications/{notificationId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budget",
+								"notifications",
+								"{notificationId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete an Existing Notification",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budget/notifications/{notificationId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budget",
+								"notifications",
+								"{notificationId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Budgets",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create a new Budget",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete many Budgets at once",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets/bulk/delete.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets",
+								"bulk",
+								"delete.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get counts of all Budget types and statuses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets/counts",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets",
+								"counts"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a specific Budget",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets/{id}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets",
+								"{id}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update an existing Budget",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets/{id}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets",
+								"{id}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete an existing Budget Copy",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets/{id}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets",
+								"{id}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get daily Budget capacity used",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/budgets/{id}/usages.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"budgets",
+								"{id}",
+								"usages.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get the budgets usages for a set of Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/budgets/usages.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"budgets",
+								"usages.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Calendar Events",
+			"item": [
+				{
+					"name": "Generate agenda report in CSV format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/calendar/events.csv",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"calendar",
+								"events.csv"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate agenda report in HTML format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/calendar/events.html",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"calendar",
+								"events.html"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Retrieve the Calendar events",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/calendar/events.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"calendar",
+								"events.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate agenda report in PDF format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/calendar/events.pdf",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"calendar",
+								"events.pdf"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate agenda report in XLSX format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/calendar/events.xlsx",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"calendar",
+								"events.xlsx"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Categories",
+			"item": [
+				{
+					"name": "Returns a list of Teamwork Project Categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/teamwork/categories.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"teamwork",
+								"categories.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Companies",
+			"item": [
+				{
+					"name": "Get all Companies",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/companies.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"companies.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a specific Company",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/companies/208980.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"companies",
+								"208980.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Custom Fields",
+			"item": [
+				{
+					"name": "Get all Custom Fields",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create a new Custom Field",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete many Custom Fields at once",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields/bulk/delete.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields",
+								"bulk",
+								"delete.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a Custom Field by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields/{customFieldId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields",
+								"{customFieldId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update an existing Custom Field",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields/{customFieldId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields",
+								"{customFieldId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update an existing Custom Field Copy",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields/{customFieldId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields",
+								"{customFieldId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete an existing Custom Field",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/customfields/{customFieldId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"customfields",
+								"{customFieldId}.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Dashboards",
+			"item": [
+				{
+					"name": "Returns a list of Teamwork Project Categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/dashboards.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"dashboards.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Features",
+			"item": [
+				{
+					"name": "Returns a list of Teamwork Project Categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/features.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"features.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "File Comments",
+			"item": [
+				{
+					"name": "Get a list of Comments for a File",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/files/{fileId}/comments.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"files",
+								"{fileId}",
+								"comments.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Importers",
+			"item": [
+				{
+					"name": "Get stats about Importers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/importer/stats.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"importer",
+								"stats.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Milestone Comments",
+			"item": [
+				{
+					"name": "Get a list of Comments for a Milestone",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones/{milestoneId}/comments.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones",
+								"{milestoneId}",
+								"comments.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Milestones",
+			"item": [
+				{
+					"name": "Generate Milestone report in CSV format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones.csv",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones.csv"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Milestone report in HTML format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones.html",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones.html"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Milestones",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Milestone report in PDF format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones.pdf",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones.pdf"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Milestone report in XLSX format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones.xlsx",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones.xlsx"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Milestones by Due Date in a time range",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones/metrics/deadlines.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones",
+								"metrics",
+								"deadlines.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Milestones by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/milestones/{milestonId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"milestones",
+								"{milestonId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Milestones in a Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/milestones.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"milestones.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Notebook Commets",
+			"item": [
+				{
+					"name": "Get a list of Comments for a Notebook",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/comments.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"comments.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Notebooks",
+			"item": [
+				{
+					"name": "Get a list of Notebooks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a specific Notebook",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Edits a Notebook",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete an existing Notebook",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Compare 2 Notebook Versions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/compare.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"compare.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Lock a Notebook",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/lock.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"lock.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Unlock a Notebook",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/lock.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"lock.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Notebook Versions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/versions.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"versions.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Notebook Versions",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/versions.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"versions.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a Notebook Version",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/notebooks/{notebookId}/versions/{versionId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"notebooks",
+								"{notebookId}",
+								"versions",
+								"{versionId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create a  new Notebook",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/notebooks.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"notebooks.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "People",
+			"item": [
+				{
+					"name": "Returns a list of People",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/people.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"people.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Performance of users completing the most Tasks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/people/metrics/performance.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"people",
+								"metrics",
+								"performance.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Return the user utilization",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/people/utilization.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"people",
+								"utilization.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add People to a Project",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/people.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"people.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Return a list of People on a Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/people.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"people.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "People Status",
+			"item": [
+				{
+					"name": "Get all statuses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/statuses.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"statuses.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get the People Status Timeline",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/statuses/timeline.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"statuses",
+								"timeline.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Status Timeline for a Specific Team",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/teams/{teamId}/statuses/timeline.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"teams",
+								"{teamId}",
+								"statuses",
+								"timeline.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Person",
+			"item": [
+				{
+					"name": "Returns a Person",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/people/{personId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"people",
+								"{personId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Return a Person on a Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/people/{personId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"people",
+								"{personId}.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Project Updates",
+			"item": [
+				{
+					"name": "Get all Project Updates",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/updates.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"updates.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Updates from a specific Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectIds}/updates.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectIds}",
+								"updates.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Projects",
+			"item": [
+				{
+					"name": "Generate Project report in CSV format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects.csv",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects.csv"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Project report in HTML format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects.html",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects.html"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Returns a list of Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Project report in PDF format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects.pdf",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects.pdf"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Project report in XLSX format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects.xlsx",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects.xlsx"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Set the default features order in Tab",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/featureorder.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"featureorder.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get the total count of active Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/metrics/active.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"metrics",
+								"active.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get the total billable time per Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/metrics/billable.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"metrics",
+								"billable.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a health summary of all Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/metrics/healths.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"metrics",
+								"healths.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Return open invoices across all Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/metrics/invoices.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"metrics",
+								"invoices.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get number of owned and un-assigned projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/metrics/owners.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"metrics",
+								"owners.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Return un-billed expenses across all Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/metrics/unbilled.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"metrics",
+								"unbilled.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Returns a list of starred Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/starred.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"starred.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Returns a list of Teamwork Sample Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/teamwork/samples.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"teamwork",
+								"samples.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Returns a list of Project templates",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/templates.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"templates.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Returns a Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/1329255.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"1329255.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Returns a Project features order to display in tab",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/597924/featureorder.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"597924",
+								"featureorder.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Sets the Project features order to display in tab",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/featureorder.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"featureorder.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Risks",
+			"item": [
+				{
+					"name": "Get Risks for a specific Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/risks",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"risks"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Copy Project Risks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/risks/copy",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"risks",
+								"copy"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Risks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/risks.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"risks.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Summary",
+			"item": [
+				{
+					"name": "Get Project Summary dashboard",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/summary.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"summary.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get installation Summary dashboard",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/summary.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"summary.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Tags",
+			"item": [
+				{
+					"name": "Get all Tags",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tags.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tags.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create a single Tag",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tags.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tags.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete many Tags at once",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tags/bulk/delete.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tags",
+								"bulk",
+								"delete.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get details of an Individual Tag",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tags/{tagId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tags",
+								"{tagId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update a single Tag",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tags/{tagId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tags",
+								"{tagId}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete a single Tag",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tags/{tagId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tags",
+								"{tagId}.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Task Lists",
+			"item": [
+				{
+					"name": "Get Tasklists in a Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/1329255/tasklists",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"1329255",
+								"tasklists"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Tasklist report in CSV format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/tasklists.csv",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"tasklists.csv"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Tasklist report in HTML format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/tasklists.html",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"tasklists.html"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Tasklist report in PDF format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/597924/tasklists.pdf",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"597924",
+								"tasklists.pdf"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Tasklist report in XLSX format",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{projectId}/tasklists.XLSX",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{projectId}",
+								"tasklists.XLSX"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Tasklists",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tasklists",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tasklists"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Tasks",
+			"item": [
+				{
+					"name": "Total count of completed Tasks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tasks/metrics/complete.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tasks",
+								"metrics",
+								"complete.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get total count of late Tasks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tasks/metrics/late.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tasks",
+								"metrics",
+								"late.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Time Tracking",
+			"item": [
+				{
+					"name": "Get Time entries for a specific allocation",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/allocations/{allocationId}/time.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"allocations",
+								"{allocationId}",
+								"time.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all your running Timers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/me/timers.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"me",
+								"timers.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Time enteries for a specific Project",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/1329255/time.json?startDate=2024-10-07&endDate=2024-10-08",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"1329255",
+								"time.json"
+							],
+							"query": [
+								{
+									"key": "startDate",
+									"value": "2024-10-07"
+								},
+								{
+									"key": "endDate",
+									"value": "2024-10-08"
+								},
+								{
+									"key": "fields[timelogs]",
+									"value": "id,timeLogged,minutes,description",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Timelog totals",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/projects/{id}/time/total.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"projects",
+								"{id}",
+								"time",
+								"total.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Time entries for a specific task",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tasks/{id}/time.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tasks",
+								"{id}",
+								"time.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Timelog totals for a specific task",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/tasks/{id}/time/total.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"tasks",
+								"{id}",
+								"time",
+								"total.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Time entries",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/time.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"time.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all Timelog totals",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/time/total.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"time",
+								"total.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a specific time entry",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/time/{id}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"time",
+								"{id}.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all running Timers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/timers.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"timers.json"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get a specific Timer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/timers/{timerId}.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"timers",
+								"{timerId}.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Workload",
+			"item": [
+				{
+					"name": "Retrieve user Workload planner",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{Domain}}{{Path}}/workload/planners.json",
+							"host": [
+								"{{Domain}}{{Path}}"
+							],
+							"path": [
+								"workload",
+								"planners.json"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Date Range",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Basic {{api_key}}",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{Domain}}{{Path}}/projects/1329255/time.json?startDate=2025-06-01&endDate=2025-06-15&isBillable=true",
+					"host": [
+						"{{Domain}}{{Path}}"
+					],
+					"path": [
+						"projects",
+						"1329255",
+						"time.json"
+					],
+					"query": [
+						{
+							"key": "startDate",
+							"value": "2025-06-01"
+						},
+						{
+							"key": "endDate",
+							"value": "2025-06-15"
+						},
+						{
+							"key": "isBillable",
+							"value": "true"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "basic",
+		"basic": [
+			{
+				"key": "username",
+				"value": "{{Username}}",
+				"type": "string"
+			},
+			{
+				"key": "password",
+				"value": "{{Password}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

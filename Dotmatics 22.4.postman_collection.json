@@ -1,0 +1,318 @@
+{
+	"info": {
+		"_postman_id": "baba929a-f16f-4ebc-a3d2-03d15264b18a",
+		"name": "Dotmatics 22.4",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39942558"
+	},
+	"item": [
+		{
+			"name": "auth",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://{{Domain-Dev}}.{{base_url}}/browser/api/authenticate/requestToken",
+					"protocol": "https",
+					"host": [
+						"{{Domain-Dev}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"authenticate",
+						"requestToken"
+					],
+					"query": [
+						{
+							"key": "isid",
+							"value": "{{automation-user}}",
+							"description": "Only available in PROD",
+							"disabled": true
+						},
+						{
+							"key": "password",
+							"value": "{{prod-pass}}",
+							"description": "Only available in PROD; this is uri encoded",
+							"disabled": true
+						},
+						{
+							"key": "isid",
+							"value": "{{prod-isid}}",
+							"disabled": true
+						},
+						{
+							"key": "password",
+							"value": "{{dev-pass}}",
+							"description": "this is uri encoded",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Users",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{Domain-Dev}}.{{base_url}}/browser/api/users?token={{token}}",
+					"protocol": "https",
+					"host": [
+						"{{Domain-Dev}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"users"
+					],
+					"query": [
+						{
+							"key": "token",
+							"value": "{{token}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Compound Register",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{Domain-Dev}}.{{base_url}}/browser/api/register/structures/1001799?token={{token}}",
+					"protocol": "https",
+					"host": [
+						"{{Domain-Dev}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"register",
+						"structures",
+						"1001799"
+					],
+					"query": [
+						{
+							"key": "token",
+							"value": "{{token}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get writeup",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{Domain-clone-bkup}}.{{base_url}}/browser/api/studies/experiment/138758/writeup/{includeHtml}?token={{token}}",
+					"protocol": "https",
+					"host": [
+						"{{Domain-clone-bkup}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"studies",
+						"experiment",
+						"138758",
+						"writeup",
+						"{includeHtml}"
+					],
+					"query": [
+						{
+							"key": "token",
+							"value": "{{token}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get DS Summary data (clone bkup)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{Domain-Dev}}.{{base_url}}/browser/api/data/preludeAdmin/101000/1428_FORMATTED_ID,1428_FORMATTED_BATCH_ID,1428_ASSAY_TYPE,1428_TARGET,1428_PROTOCOL,1428_CELL_LINE,1428_CREATED_DATE,1428_ISID,1428_LAYER,1428_PLATE_NUMBER,1428_IC50,1428_LOCATION,1428_PASSAGE,1428_PLATE_NAME,1428_Z_PRIME,1428_REPORTED_RESULT,1428_RESULT,1428_RESULT_NUMERIC,1428_SAMPLE_NUM,1428_SAMPLE_TYPE,1428_R2,1428_EXPERIMENT_ID,1428_DESCR/PRT5000393-001?token={{token}}",
+					"protocol": "https",
+					"host": [
+						"{{Domain-Dev}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"data",
+						"preludeAdmin",
+						"101000",
+						"1428_FORMATTED_ID,1428_FORMATTED_BATCH_ID,1428_ASSAY_TYPE,1428_TARGET,1428_PROTOCOL,1428_CELL_LINE,1428_CREATED_DATE,1428_ISID,1428_LAYER,1428_PLATE_NUMBER,1428_IC50,1428_LOCATION,1428_PASSAGE,1428_PLATE_NAME,1428_Z_PRIME,1428_REPORTED_RESULT,1428_RESULT,1428_RESULT_NUMERIC,1428_SAMPLE_NUM,1428_SAMPLE_TYPE,1428_R2,1428_EXPERIMENT_ID,1428_DESCR",
+						"PRT5000393-001"
+					],
+					"query": [
+						{
+							"key": "token",
+							"value": "{{token}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Protocol Ids",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{Domain-Dev}}.{{base_url}}/browser/api/query/preludeAdmin/101000/1428/FORMATTED_BATCH_ID/startslike/PRT?token={{token}}&limit=100000",
+					"protocol": "https",
+					"host": [
+						"{{Domain-Dev}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"query",
+						"preludeAdmin",
+						"101000",
+						"1428",
+						"FORMATTED_BATCH_ID",
+						"startslike",
+						"PRT"
+					],
+					"query": [
+						{
+							"key": "token",
+							"value": "{{token}}"
+						},
+						{
+							"key": "limit",
+							"value": "100000"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get summary data (batch)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Dotmatics {{token}}",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "data",
+							"value": "[ \"188998\", \"188997\", \"188906\", \"188905\"]",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{Domain-clone-bkup}}.{{base_url}}/browser/api/data/preludeAdmin/98000/1404",
+					"protocol": "https",
+					"host": [
+						"{{Domain-clone-bkup}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"data",
+						"preludeAdmin",
+						"98000",
+						"1404"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get DS Summary data",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://{{Domain-clone}}.{{base_url}}/browser/api/data/preludeAdmin/100000/1423_PROTOCOL,1423_PROTOCOL_ID,1423_ISID,1423_CREATED_DATE/138443?token={{token}}",
+					"protocol": "https",
+					"host": [
+						"{{Domain-clone}}",
+						"{{base_url}}"
+					],
+					"path": [
+						"browser",
+						"api",
+						"data",
+						"preludeAdmin",
+						"100000",
+						"1423_PROTOCOL,1423_PROTOCOL_ID,1423_ISID,1423_CREATED_DATE",
+						"138443"
+					],
+					"query": [
+						{
+							"key": "token",
+							"value": "{{token}}"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
